@@ -1,0 +1,1449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="514" failures="19" errors="0" time="9.586">
+  <testsuite name="MockProvingBackend" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="6.311" tests="19">
+    <testcase classname="MockProvingBackend › Proof Format" name="should generate 256-byte proofs (Groth16 format)" time="0.012">
+    </testcase>
+    <testcase classname="MockProvingBackend › Proof Format" name="should generate proofs with correct component sizes" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Deterministic Proof Generation" name="should generate identical proofs for the same witness" time="0.002">
+    </testcase>
+    <testcase classname="MockProvingBackend › Deterministic Proof Generation" name="should generate different proofs for different witnesses" time="0.003">
+    </testcase>
+    <testcase classname="MockProvingBackend › Deterministic Proof Generation" name="should generate different proofs with different seeds" time="0.002">
+    </testcase>
+    <testcase classname="MockProvingBackend › Deterministic Proof Generation" name="should generate identical proofs with the same seed" time="0.004">
+    </testcase>
+    <testcase classname="MockProvingBackend › Proof Validity Control" name="should generate non-zero proofs when generateValidProofs is true" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Proof Validity Control" name="should generate zero proofs when generateValidProofs is false" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Proof Validity Control" name="should generate different invalid proofs for different witnesses" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Delay Simulation" name="should complete quickly without delay" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Delay Simulation" name="should respect simulateDelay configuration" time="0.056">
+    </testcase>
+    <testcase classname="MockProvingBackend › Delay Simulation" name="should not delay when simulateDelay is 0" time="0">
+    </testcase>
+    <testcase classname="MockProvingBackend › ProvingBackend Interface" name="should implement the ProvingBackend interface" time="0.004">
+    </testcase>
+    <testcase classname="MockProvingBackend › ProvingBackend Interface" name="should accept any witness shape" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Proof Component Derivation" name="should generate different components (a, b, c)" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Proof Component Derivation" name="should generate non-repeating bytes within components" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Edge Cases" name="should handle witness with empty hash_path" time="0.001">
+    </testcase>
+    <testcase classname="MockProvingBackend › Edge Cases" name="should handle witness with long hash_path" time="0">
+    </testcase>
+    <testcase classname="MockProvingBackend › Edge Cases" name="should handle witness with maximum field values" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="NoirBackend schema version validation" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="6.3" tests="17">
+    <testcase classname="NoirBackend schema version validation › validateAndStoreSchemaVersion" name="should store schema_version when present in manifest" time="0.022">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › validateAndStoreSchemaVersion" name="should treat missing schema_version as &quot;0.0.0&quot; for backward compatibility" time="0.005">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › validateAndStoreSchemaVersion" name="should not set schema_version for circuits without public_input_schema" time="0.002">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › validateAndStoreSchemaVersion" name="should not set schema_version for circuits with empty public_input_schema" time="0.001">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › getSchemaVersion" name="should return the stored schema version" time="0.002">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › getSchemaVersion" name="should return undefined when no manifest is provided" time="0">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › getSchemaVersion" name="should return &quot;0.0.0&quot; for circuits with missing schema_version" time="0.005">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should return true for identical versions" time="0.002">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should return true for same major.minor with different patch" time="0.004">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should return false for different major versions" time="0.001">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should return false for different minor versions" time="0.001">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should handle version &quot;0.0.0&quot; correctly" time="0">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should handle large version numbers" time="0.001">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › isSchemaVersionCompatible" name="should throw error for invalid version format" time="0.049">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › integration with real manifest" name="should correctly load and validate withdraw circuit schema version" time="0.001">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › integration with real manifest" name="should correctly load and validate commitment circuit schema version" time="0.002">
+    </testcase>
+    <testcase classname="NoirBackend schema version validation › integration with real manifest" name="should detect incompatibility between withdraw and commitment schemas" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Performance Metrics" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="6.604" tests="17">
+    <testcase classname="Performance Metrics › calculatePerformanceStats" name="should calculate statistics for a set of measurements" time="0.025">
+    </testcase>
+    <testcase classname="Performance Metrics › calculatePerformanceStats" name="should handle empty measurements" time="0.002">
+    </testcase>
+    <testcase classname="Performance Metrics › calculatePerformanceStats" name="should handle single measurement" time="0.001">
+    </testcase>
+    <testcase classname="Performance Metrics › calculatePerformanceStats" name="should calculate correct percentiles for larger dataset" time="0.002">
+    </testcase>
+    <testcase classname="Performance Metrics › calculatePerformanceStats" name="should handle measurements with outliers" time="0.004">
+    </testcase>
+    <testcase classname="Performance Metrics › getBackendType" name="should identify mock backend" time="0.001">
+    </testcase>
+    <testcase classname="Performance Metrics › getBackendType" name="should return unknown for unrecognized backend" time="0">
+    </testcase>
+    <testcase classname="Performance Metrics › generateBackendPerformanceComparison" name="should generate performance comparison from test results" time="0.001">
+    </testcase>
+    <testcase classname="Performance Metrics › generateBackendPerformanceComparison" name="should handle empty test results" time="0.002">
+    </testcase>
+    <testcase classname="Performance Metrics › generateBackendPerformanceComparison" name="should filter out zero timing values" time="0.02">
+    </testcase>
+    <testcase classname="Performance Metrics › formatPerformanceStats" name="should format performance statistics as human-readable string" time="0.002">
+    </testcase>
+    <testcase classname="Performance Metrics › formatPerformanceStats" name="should handle empty statistics" time="0">
+    </testcase>
+    <testcase classname="Performance Metrics › generatePerformanceReport" name="should generate comprehensive performance report" time="0.003">
+    </testcase>
+    <testcase classname="Performance Metrics › generatePerformanceReport" name="should include warnings for slow performance" time="0.005">
+    </testcase>
+    <testcase classname="Performance Metrics › generatePerformanceReport" name="should detect high p99 latency" time="0.001">
+    </testcase>
+    <testcase classname="Performance Metrics › compareBackendPerformance" name="should compare performance between mock and real backends" time="0.001">
+    </testcase>
+    <testcase classname="Performance Metrics › compareBackendPerformance" name="should show p95 and p99 comparisons" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Environment-Based Configuration" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="6.668" tests="30">
+    <testcase classname="Environment-Based Configuration › getBackendTypeFromEnvironment" name="should return &quot;mock&quot; by default" time="0.01">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getBackendTypeFromEnvironment" name="should return &quot;mock&quot; when BACKEND_TYPE is &quot;mock&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getBackendTypeFromEnvironment" name="should return &quot;real&quot; when BACKEND_TYPE is &quot;real&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getBackendTypeFromEnvironment" name="should throw ConfigurationError for invalid BACKEND_TYPE" time="0.057">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getCircuitArtifactsPathFromEnvironment" name="should return default path &quot;./artifacts/zk&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getCircuitArtifactsPathFromEnvironment" name="should return custom path from CIRCUIT_ARTIFACTS_PATH" time="0">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getManifestPathFromEnvironment" name="should return default path &quot;{CIRCUIT_ARTIFACTS_PATH}/manifest.json&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getManifestPathFromEnvironment" name="should use CIRCUIT_ARTIFACTS_PATH for default manifest path" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getManifestPathFromEnvironment" name="should return custom path from MANIFEST_PATH" time="0">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getManifestPathFromEnvironment" name="should prioritize MANIFEST_PATH over CIRCUIT_ARTIFACTS_PATH" time="0.002">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getTimeoutFromEnvironment" name="should return 5000ms for mock backend by default" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getTimeoutFromEnvironment" name="should return 60000ms for real backend by default" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getTimeoutFromEnvironment" name="should return custom timeout from TIMEOUT_MS" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getTimeoutFromEnvironment" name="should throw ConfigurationError for invalid TIMEOUT_MS" time="0.003">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getTimeoutFromEnvironment" name="should throw ConfigurationError for negative TIMEOUT_MS" time="0.002">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getTimeoutFromEnvironment" name="should throw ConfigurationError for zero TIMEOUT_MS" time="0.002">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getVerboseFromEnvironment" name="should return false by default" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getVerboseFromEnvironment" name="should return true when HARNESS_VERBOSE is &quot;true&quot;" time="0">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getVerboseFromEnvironment" name="should return false when HARNESS_VERBOSE is &quot;false&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › getVerboseFromEnvironment" name="should return false for any other value" time="0">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should create config with mock backend by default" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should create config with mock backend when BACKEND_TYPE is &quot;mock&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should use custom timeout from TIMEOUT_MS" time="0">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should enable verbose logging from HARNESS_VERBOSE" time="0.068">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should override environment variables with explicit options" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should set skipCleanup from options" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should throw ConfigurationError for invalid backend type" time="0.003">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should throw ConfigurationError for invalid timeout" time="0.001">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should include pool config in result" time="0.002">
+    </testcase>
+    <testcase classname="Environment-Based Configuration › createConfigFromEnvironment" name="should include contract client in result" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Artifact Loading and Validation" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="6.802" tests="19">
+    <testcase classname="Artifact Loading and Validation › loadManifest" name="should load manifest from file" time="0.023">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › loadManifest" name="should throw ConfigurationError for non-existent manifest" time="0.037">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › getCircuitEntry" name="should get circuit entry from manifest" time="0.003">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › getCircuitEntry" name="should throw ConfigurationError for non-existent circuit" time="0.005">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › getCircuitEntry" name="should include available circuits in error message" time="0.002">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › loadArtifactsFromManifest" name="should load withdraw circuit artifacts" time="0.023">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › loadArtifactsFromManifest" name="should load commitment circuit artifacts" time="0.014">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › loadArtifactsFromManifest" name="should validate artifact integrity by default" time="0.01">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › loadArtifactsFromManifest" name="should throw ConfigurationError for non-existent circuit" time="0.01">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › loadArtifactsFromManifest" name="should throw ConfigurationError for non-existent manifest" time="0.002">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactIntegrity" name="should validate correct artifacts" time="0.004">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactIntegrity" name="should throw ConfigurationError for corrupted artifacts" time="0.004">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactsComplete" name="should validate complete artifacts" time="0.008">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactsComplete" name="should throw ConfigurationError for missing ACIR" time="0.003">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactsComplete" name="should throw ConfigurationError for missing ABI" time="0.002">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactsComplete" name="should include actionable error message" time="0.001">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › validateArtifactsComplete" name="should not require vkey for validation" time="0.003">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › Error Messages" name="should provide actionable error messages for missing artifacts" time="0.001">
+    </testcase>
+    <testcase classname="Artifact Loading and Validation › Error Messages" name="should provide actionable error messages for integrity failures" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="WithdrawHarness Performance Metrics Integration" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:30" time="0.548" tests="3">
+    <testcase classname="WithdrawHarness Performance Metrics Integration › Performance metrics with mock test results" name="should calculate performance statistics from test results" time="0.057">
+    </testcase>
+    <testcase classname="WithdrawHarness Performance Metrics Integration › Performance metrics with mock test results" name="should generate performance report from mock results" time="0.003">
+    </testcase>
+    <testcase classname="WithdrawHarness Performance Metrics Integration › Performance metrics with mock test results" name="should compare mock vs real backend performance" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="Contract error class mapping (ZK-116)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="0.418" tests="19">
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps UnknownRoot (40) to STALE_ROOT" time="0.007">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps NullifierAlreadySpent (41) to SPENT_NULLIFIER" time="0">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps InvalidProof (42) to INVALID_PROOF" time="0.001">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps MalformedProofA (60) to MALFORMED_INPUT" time="0">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps MalformedProofB (61) to MALFORMED_INPUT" time="0">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps MalformedProofC (62) to MALFORMED_INPUT" time="0.001">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps PublicInputsTooShort (70) to MALFORMED_INPUT" time="0">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="maps PublicInputsTooLong (71) to MALFORMED_INPUT" time="0">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="returns undefined for unrelated error codes" time="0.001">
+    </testcase>
+    <testcase classname="Contract error class mapping (ZK-116)" name="covers all four withdraw failure classes in the mapping" time="0">
+    </testcase>
+    <testcase classname="WithdrawFailureError type guard (ZK-116)" name="is an instance of Error" time="0">
+    </testcase>
+    <testcase classname="WithdrawFailureError type guard (ZK-116)" name="exposes failureClass" time="0">
+    </testcase>
+    <testcase classname="WithdrawFailureError type guard (ZK-116)" name="is NOT an instance of WitnessValidationError" time="0">
+    </testcase>
+    <testcase classname="WithdrawFailureError type guard (ZK-116)" name="name is WithdrawFailureError" time="0">
+    </testcase>
+    <testcase classname="WitnessValidationError → PRECHECK_FAILED (ZK-116)" name="address error maps to PRECHECK_FAILED at integration layer" time="0.001">
+    </testcase>
+    <testcase classname="WitnessValidationError → PRECHECK_FAILED (ZK-116)" name="PROOF_FORMAT error maps to PRECHECK_FAILED" time="0.001">
+    </testcase>
+    <testcase classname="Privacy-safe error messages (ZK-116)" name="STALE_ROOT error message does not leak nullifier data" time="0.001">
+    </testcase>
+    <testcase classname="Privacy-safe error messages (ZK-116)" name="SPENT_NULLIFIER error message is privacy-safe" time="0.001">
+    </testcase>
+    <testcase classname="Privacy-safe error messages (ZK-116)" name="INVALID_PROOF error message is generic" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="Zero-value field encoding (ZK-103)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:30" time="0.834" tests="14">
+    <testcase classname="Zero-value field encoding (ZK-103)" name="fieldToHex(0n) === 64 zeros" time="0.006">
+    </testcase>
+    <testcase classname="Zero-value field encoding (ZK-103)" name="fieldToBuffer(0n) === 32-byte zero buffer" time="0.002">
+    </testcase>
+    <testcase classname="Zero-value field encoding (ZK-103)" name="encodeAmount(0n) produces 64-char hex zero (not bare &quot;0&quot;)" time="0.001">
+    </testcase>
+    <testcase classname="Zero-value field encoding (ZK-103)" name="encodeFee(0n) produces 64-char hex zero (not bare &quot;0&quot;)" time="0.015">
+    </testcase>
+    <testcase classname="Zero-value field encoding (ZK-103)" name="ZERO_FIELD_HEX constant equals 64 zeros" time="0.001">
+    </testcase>
+    <testcase classname="Zero-value field encoding (ZK-103)" name="encodeStellarAddress with zero-account sentinel gives 64-char hex zero" time="0.002">
+    </testcase>
+    <testcase classname="Serialized public inputs: no bare &quot;0&quot; strings at contract boundary (ZK-103)" name="all serialized fields are 64-char hex strings (no bare &quot;0&quot;)" time="0.002">
+    </testcase>
+    <testcase classname="Serialized public inputs: no bare &quot;0&quot; strings at contract boundary (ZK-103)" name="zero amount serializes to 64-char hex zero, not bare &quot;0&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Serialized public inputs: no bare &quot;0&quot; strings at contract boundary (ZK-103)" name="zero fee serializes to 64-char hex zero, not bare &quot;0&quot;" time="0.001">
+    </testcase>
+    <testcase classname="Serialized public inputs: no bare &quot;0&quot; strings at contract boundary (ZK-103)" name="zero relayer serializes to 64-char hex zero" time="0.001">
+    </testcase>
+    <testcase classname="Serialized public inputs: no bare &quot;0&quot; strings at contract boundary (ZK-103)" name="packed buffer for all-zero inputs is 256 bytes of zeros (except denomination)" time="0.002">
+    </testcase>
+    <testcase classname="Contract verifier inputs zero round-trip (ZK-103)" name="serializeContractVerifierInputs with zero fee/relayer produces all-hex output" time="0.001">
+    </testcase>
+    <testcase classname="Contract verifier inputs zero round-trip (ZK-103)" name="zero fee in contract verifier is 64 hex zeros" time="0.001">
+    </testcase>
+    <testcase classname="nullifierHash zero encoding (ZK-103)" name="encodeNullifierHash never produces a bare &quot;0&quot; string" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="ZK-108: Withdrawal Schema Order Parity" errors="0" failures="3" skipped="0" timestamp="2026-11-30T21:34:24" time="6.947" tests="19">
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Export Existence" name="should export WITHDRAWAL_PUBLIC_INPUT_SCHEMA from encoding.ts" time="0.008">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Export Existence" name="should export WITHDRAWAL_PUBLIC_INPUT_SCHEMA from public_inputs.ts" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Export Existence" name="should export CONTRACT_VERIFIER_INPUT_SCHEMA from public_inputs.ts" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Public Input Schema Parity" name="should have compatible schema order between encoding.ts and public_inputs.ts" time="0.002">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Public Input Schema Parity" name="should document the schema difference clearly" time="0">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Public Input Schema Parity" name="should maintain consistent field names in the same order for common fields" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Content Validation" name="should include all required withdrawal public inputs" time="0.008">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Content Validation" name="should have denomination field in public_inputs.ts schema (ZK-030)" time="0">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Content Validation" name="should include pool_id and denomination in contract verifier schema (ZK-087)" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Content Validation" name="should have contract verifier schema match full schema exactly (ZK-087)" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Order Critical Fields" name="should have pool_id as the first public input" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Order Critical Fields" name="should have root as the second public input" time="0">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Order Critical Fields" name="should have nullifier_hash as the third public input" time="0">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Order Critical Fields" name="should maintain pool-scoped nullifier semantics (ZK-035)" time="0">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › No Competing Schema Definitions" name="should not have divergent schema exports in the same module" time="0.001">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › No Competing Schema Definitions" name="should not have divergent schema exports in public_inputs.ts" time="0">
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Schema Immutability" name="should not allow schema modification at runtime" time="0.005">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 8
+Received: 9
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_parity.test.ts:189:37)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Documentation Consistency" name="should have schema order matching circuit documentation" time="0.005">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: &quot;pool_id&quot;
+Received: &quot;modified&quot;
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_parity.test.ts:212:35)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ZK-108: Withdrawal Schema Order Parity › Artifact Schema Parity (ZK-087)" name="should match the verifier_schema.json artifact" time="0.006">
+      <failure>Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 2
+
+  Array [
+-   &quot;pool_id&quot;,
++   &quot;modified&quot;,
+    &quot;root&quot;,
+    &quot;nullifier_hash&quot;,
+    &quot;recipient&quot;,
+    &quot;amount&quot;,
+    &quot;relayer&quot;,
+    &quot;fee&quot;,
+    &quot;denomination&quot;,
++   &quot;new_field&quot;,
+  ]
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_parity.test.ts:227:48)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Public Input Encoding (ZK-008)" errors="0" failures="3" skipped="0" timestamp="2026-11-30T21:34:24" time="7.12" tests="55">
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="converts bigint to canonical hex string" time="0.008">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="throws for out-of-range values" time="0.045">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="parses hex string to field element" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="reduces hex string modulo field prime" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="converts buffer to field element" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="serializes field element to buffer" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Field element encoding" name="serializes non-zero field element correctly" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes pool_id from hex string" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for invalid pool_id length" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes Merkle root from buffer" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for invalid Merkle root length" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes nullifier from buffer" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for invalid nullifier length" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes secret from buffer" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes Stellar address to field" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for invalid Stellar address" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes amount as hex string" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for negative amount" time="0.003">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes fee as hex string" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for negative fee" time="0.019">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="encodes denomination as hex string" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="throws for zero or negative denomination" time="0.002">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input encoding" name="computes nullifier hash with domain separation" time="0.003">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="handles zero amount correctly" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="handles zero fee correctly" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="handles zero field element correctly" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="handles boundary amount of 1" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="handles large amount near field modulus" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="handles fee equal to amount" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Zero values and boundary amounts" name="serializes zero values correctly with canonical hex" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Invalid Stellar address inputs" name="rejects empty string" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Invalid Stellar address inputs" name="rejects invalid format" time="0.004">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Invalid Stellar address inputs" name="rejects malformed G-address" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Invalid Stellar address inputs" name="rejects non-G prefix" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Invalid Stellar address inputs" name="accepts valid zero account" time="0.003">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input schemas" name="defines withdrawal public input schema" time="0.002">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input schemas" name="defines contract verifier input schema" time="0.007">
+      <failure>Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 0
++ Received  + 2
+
+  Array [
++   &quot;pool_id&quot;,
+    &quot;root&quot;,
+    &quot;nullifier_hash&quot;,
+    &quot;recipient&quot;,
+    &quot;amount&quot;,
+    &quot;relayer&quot;,
+    &quot;fee&quot;,
++   &quot;denomination&quot;,
+  ]
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/public_inputs.test.ts:243:46)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Public input schemas" name="contract verifier schema excludes pool_id and denomination" time="0.002">
+      <failure>Error: expect(received).not.toContain(expected) // indexOf
+
+Expected value: not &quot;pool_id&quot;
+Received array:     [&quot;pool_id&quot;, &quot;root&quot;, &quot;nullifier_hash&quot;, &quot;recipient&quot;, &quot;amount&quot;, &quot;relayer&quot;, &quot;fee&quot;, &quot;denomination&quot;]
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/public_inputs.test.ts:254:50)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Serialization" name="serializes withdrawal public inputs with canonical hex for amount/fee/denomination" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Serialization" name="serializes contract verifier inputs with canonical hex" time="0.002">
+      <failure>Error: expect(received).toHaveLength(expected)
+
+Expected length: 6
+Received length: 8
+Received array:  [&quot;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&quot;, &quot;bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb&quot;, &quot;cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc&quot;, &quot;dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd&quot;, &quot;0000000000000000000000000000000000000000000000000000000000000064&quot;, &quot;eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee&quot;, &quot;000000000000000000000000000000000000000000000000000000000000000a&quot;, &quot;0000000000000000000000000000000000000000000000000000000000000064&quot;]
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/public_inputs.test.ts:288:33)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Serialization" name="packs withdrawal public inputs from individual values" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Serialization" name="validates missing public inputs" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Serialization" name="rejects decimal strings for amount, fee, and denomination" time="0.003">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Encoding consistency" name="same input produces same encoded output" time="0.001">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Encoding consistency" name="different inputs produce different encoded outputs" time="0">
+    </testcase>
+    <testcase classname="Public Input Encoding (ZK-008) › Encoding consistency" name="byte serialization matches hex encoding" time="0.001">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="fieldToBuffer is big-endian: MSB at index 0, LSB at index 31" time="0">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="fieldToBuffer(256n): byte 30 = 0x01, byte 31 = 0x00" time="0.005">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="bufferToField is big-endian: first byte is most significant" time="0.001">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="bufferToField([0x00, 0x01]) === 1n (not 256n)" time="0.001">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="round-trip: fieldToBuffer then bufferToField is identity" time="0.001">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="hexToField and fieldToHex are consistent with big-endian bytes" time="0">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="bufferToField(�) === 255n" time="0.001">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="bufferToField( ) === 256n" time="0">
+    </testcase>
+    <testcase classname="Endianness contract (ZK-102)" name="bufferToField(  ) === 1n" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="NULLIFIER_DOMAIN_SEP_HEX constant" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="7.047" tests="21">
+    <testcase classname="NULLIFIER_DOMAIN_SEP_HEX constant" name="is a 64-character hex string" time="0.038">
+    </testcase>
+    <testcase classname="NULLIFIER_DOMAIN_SEP_HEX constant" name="is non-zero" time="0.001">
+    </testcase>
+    <testcase classname="NULLIFIER_DOMAIN_SEP_HEX constant" name="encodes ASCII &quot;nullifier_domain_v1&quot; in the low bytes" time="0">
+    </testcase>
+    <testcase classname="NULLIFIER_DOMAIN_SEP_HEX constant" name="is less than the BN254 field modulus" time="0.002">
+    </testcase>
+    <testcase classname="computeNullifierHash domain separation" name="prepends NULLIFIER_DOMAIN_SEP before hashing" time="0.001">
+    </testcase>
+    <testcase classname="computeNullifierHash domain separation" name="differs from a two-input hash of the same inputs (domain is active)" time="0.001">
+    </testcase>
+    <testcase classname="computeNullifierHash domain separation" name="is deterministic across calls" time="0.001">
+    </testcase>
+    <testcase classname="computeNullifierHash domain separation" name="output is a 64-character canonical hex string" time="0.001">
+    </testcase>
+    <testcase classname="computeNullifierHash domain separation" name="output is within the BN254 field" time="0.001">
+    </testcase>
+    <testcase classname="Nullifier domain is disjoint from commitment domain" name="same (a, b) inputs produce different hashes in nullifier vs two-field commitment" time="0.001">
+    </testcase>
+    <testcase classname="Nullifier domain is disjoint from commitment domain" name="changing root changes nullifier hash" time="0.001">
+    </testcase>
+    <testcase classname="Nullifier domain is disjoint from commitment domain" name="changing nullifier changes nullifier hash" time="0.001">
+    </testcase>
+    <testcase classname="Cross-stack nullifier domain fixtures › ND-001 — {
+  id: &apos;ND-001&apos;,
+  description: &apos;Small field values – minimal non-zero nullifier and root&apos;,
+  nullifier: &apos;0000000000000000000000000000000000000000000000000000000000000001&apos;,
+  root: &apos;0000000000000000000000000000000000000000000000000000000000000042&apos;
+}" name="SDK computes domain-separated hash matching expected structure" time="0.001">
+    </testcase>
+    <testcase classname="Cross-stack nullifier domain fixtures › ND-001 — {
+  id: &apos;ND-001&apos;,
+  description: &apos;Small field values – minimal non-zero nullifier and root&apos;,
+  nullifier: &apos;0000000000000000000000000000000000000000000000000000000000000001&apos;,
+  root: &apos;0000000000000000000000000000000000000000000000000000000000000042&apos;
+}" name="hash is unique to this (nullifier, root) pair" time="0">
+    </testcase>
+    <testcase classname="Cross-stack nullifier domain fixtures › ND-002 — {
+  id: &apos;ND-002&apos;,
+  description: &apos;Non-trivial values – realistic random-looking inputs&apos;,
+  nullifier: &apos;aabbccdd00000000000000000000000000000000000000000000000000000000&apos;,
+  root: &apos;1122334400000000000000000000000000000000000000000000000000000000&apos;
+}" name="SDK computes domain-separated hash matching expected structure" time="0">
+    </testcase>
+    <testcase classname="Cross-stack nullifier domain fixtures › ND-002 — {
+  id: &apos;ND-002&apos;,
+  description: &apos;Non-trivial values – realistic random-looking inputs&apos;,
+  nullifier: &apos;aabbccdd00000000000000000000000000000000000000000000000000000000&apos;,
+  root: &apos;1122334400000000000000000000000000000000000000000000000000000000&apos;
+}" name="hash is unique to this (nullifier, root) pair" time="0.001">
+    </testcase>
+    <testcase classname="Cross-stack nullifier domain fixtures › ND-003 — {
+  id: &apos;ND-003&apos;,
+  description: &apos;Zero nullifier – edge case where nullifier is the additive identity&apos;,
+  nullifier: &apos;0000000000000000000000000000000000000000000000000000000000000000&apos;,
+  root: &apos;0000000000000000000000000000000000000000000000000000000000000001&apos;
+}" name="SDK computes domain-separated hash matching expected structure" time="0">
+    </testcase>
+    <testcase classname="Cross-stack nullifier domain fixtures › ND-003 — {
+  id: &apos;ND-003&apos;,
+  description: &apos;Zero nullifier – edge case where nullifier is the additive identity&apos;,
+  nullifier: &apos;0000000000000000000000000000000000000000000000000000000000000000&apos;,
+  root: &apos;0000000000000000000000000000000000000000000000000000000000000001&apos;
+}" name="hash is unique to this (nullifier, root) pair" time="0">
+    </testcase>
+    <testcase classname="Note-derived nullifier hash" name="note nullifier field encodes to non-zero 64-char hex" time="0.005">
+    </testcase>
+    <testcase classname="Note-derived nullifier hash" name="computeNullifierHash from note scalar and merkle root is stable" time="0.002">
+    </testcase>
+    <testcase classname="Note-derived nullifier hash" name="two different notes produce different nullifier hashes for the same root" time="0.008">
+    </testcase>
+  </testsuite>
+  <testsuite name="ZK-111: Redaction helpers" errors="0" failures="1" skipped="0" timestamp="2026-11-30T21:34:24" time="7.168" tests="20">
+    <testcase classname="ZK-111: Redaction helpers › Note redaction" name="should redact nullifier and secret from note" time="0.015">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Note redaction" name="should not contain raw nullifier or secret in stringified output" time="0.004">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Note redaction" name="should show partial commitment preview" time="0.022">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Backup redaction" name="should redact full backup string" time="0.009">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Backup redaction" name="should show prefix for format validation" time="0.002">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Backup redaction" name="should handle short backup strings" time="0.007">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: &quot;[REDACTED]&quot;
+Received: &quot;privacylayer-note:ab...[REDACTED] (21 chars)&quot;
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/redaction.test.ts:80:24)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › PreparedWitness redaction" name="should redact private witness fields" time="0.002">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › PreparedWitness redaction" name="should show truncated public fields for debugging" time="0">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › PreparedWitness redaction" name="should not contain full nullifier or secret in output" time="0">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › PreparedWitness redaction" name="should preserve amount and fee values" time="0">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › WithdrawalWitness redaction" name="should redact nullifier and secret" time="0.001">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › WithdrawalWitness redaction" name="should redact path_elements and path_indices" time="0.001">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › WithdrawalWitness redaction" name="should not leak sensitive data in stringified output" time="0">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Proof redaction" name="should expose only structural metadata" time="0.002">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Proof redaction" name="should not contain actual proof bytes in output" time="0.001">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Proof redaction" name="should redact raw proof bytes" time="0.005">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Generic field redaction" name="should redact sensitive keys" time="0.001">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Generic field redaction" name="should partially redact specified keys" time="0.001">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Note.toSafeString()" name="should use redaction helper" time="0.005">
+    </testcase>
+    <testcase classname="ZK-111: Redaction helpers › Note.backupToSafeString()" name="should redact backup string" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="ZK-022 — Zero-node ladder matches Noir zero derivation" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="7.245" tests="25">
+    <testcase classname="ZK-022 — Zero-node ladder matches Noir zero derivation" name="zero ladder[0] is the all-zero leaf" time="0.016">
+    </testcase>
+    <testcase classname="ZK-022 — Zero-node ladder matches Noir zero derivation" name="each ladder level is hashPair of the level below with itself" time="0.018">
+    </testcase>
+    <testcase classname="ZK-022 — Zero-node ladder matches Noir zero derivation" name="ladder length equals depth+1" time="0.003">
+    </testcase>
+    <testcase classname="ZK-022 — Zero-node ladder matches Noir zero derivation" name="empty tree root equals ladder[depth]" time="0.013">
+    </testcase>
+    <testcase classname="ZK-022 — Zero-node ladder matches Noir zero derivation" name="ladder is deterministic across multiple calls" time="0.009">
+    </testcase>
+    <testcase classname="ZK-022 — Left/right child bit ordering" name="index=0 (left child at every level): root equals manual chain up with right-zero siblings" time="0.009">
+    </testcase>
+    <testcase classname="ZK-022 — Left/right child bit ordering" name="index=1 (right child at level 0, left thereafter): sibling at level 0 is the first leaf" time="0.033">
+    </testcase>
+    <testcase classname="ZK-022 — Left/right child bit ordering" name="index=2 (binary 0010): right child at level 1, left at all others" time="0.008">
+    </testcase>
+    <testcase classname="ZK-022 — Left/right child bit ordering" name="index=7 (binary 0111): right child at levels 0,1,2; left at level 3" time="0.019">
+    </testcase>
+    <testcase classname="ZK-022 — Left/right child bit ordering" name="index=15 (all bits set, depth-4 rightmost leaf): all path indices are 1" time="0.038">
+    </testcase>
+    <testcase classname="ZK-022 — Root recomputation from proof path" name="recomputed root from proof matches tree root for leaf index 0" time="0.01">
+    </testcase>
+    <testcase classname="ZK-022 — Root recomputation from proof path" name="recomputed root from proof matches tree root for leaf index 7" time="0.037">
+    </testcase>
+    <testcase classname="ZK-022 — Root recomputation from proof path" name="tampered sibling produces different root (invalid path detection)" time="0.007">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="fixture file loads with expected structure" time="0.003">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="MV-002: single leaf at index 0 — SDK root matches recomputation" time="0.003">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="MV-003: two leaves — sibling at level 0 is the other leaf" time="0.006">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="MV-004: four leaves — prove leaf[2], sibling at level 0 is leaf[3]" time="0.011">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="MV-005: rightmost leaf (index 15) — all path indices are 1" time="0.047">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="MV-006: tampered sibling causes root mismatch (invalid path)" time="0.007">
+    </testcase>
+    <testcase classname="ZK-024 — Cross-stack Merkle inclusion vectors" name="MV-007: index=7 bit ordering matches canonical path indices [1,1,1,0]" time="0.047">
+    </testcase>
+    <testcase classname="ZK-024 — generateMerkleFixtureVectors utility" name="generates the requested number of vectors" time="0.015">
+    </testcase>
+    <testcase classname="ZK-024 — generateMerkleFixtureVectors utility" name="each vector has id, depth, leafIndex, rootHex, pathElementsHex" time="0.011">
+    </testcase>
+    <testcase classname="ZK-024 — generateMerkleFixtureVectors utility" name="same leafCount and depth produce stable (deterministic) vectors" time="0.021">
+    </testcase>
+    <testcase classname="ZK-024 — generateMerkleFixtureVectors utility" name="different leaf counts produce different roots" time="0.03">
+    </testcase>
+    <testcase classname="ZK-024 — generateMerkleFixtureVectors utility" name="validateMerkleProof accepts each generated vector path" time="0.02">
+    </testcase>
+  </testsuite>
+  <testsuite name="Versioned note serialization with integrity checks (ZK-014)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="7.114" tests="25">
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Round-trip fidelity" name="exports and imports a note with default denomination (0n)" time="0.017">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Round-trip fidelity" name="round-trips a note with non-zero denomination" time="0.004">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Round-trip fidelity" name="round-trips notes with distinct amount and denomination" time="0.002">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Round-trip fidelity" name="commitment is preserved through the backup round-trip" time="0.011">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Round-trip fidelity" name="backup string is the expected prefix + hex length" time="0.002">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Versioning" name="exported backup carries version byte 0x01" time="0.001">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Versioning" name="importBackup rejects version byte 0x00" time="0.056">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Versioning" name="importBackup rejects version byte 0x02" time="0.002">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Integrity checksum" name="detects single-bit corruption anywhere in the payload" time="0.002">
+    </testcase>
+    <testcase classname="Versioned note serialization with integrity checks (ZK-014) › Integrity checksum" name="detects corruption in the denomination field" time="0.002">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — prefix" name="rejects a string with wrong prefix" time="0.002">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — prefix" name="rejects an empty string" time="0.001">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — prefix" name="rejects the correct prefix with no hex payload" time="0.003">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — payload length" name="rejects a payload that is 1 byte too short" time="0.003">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — payload length" name="rejects a payload that is 1 byte too long" time="0.001">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — payload length" name="rejects a completely empty hex payload" time="0.001">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — payload length" name="rejects a truncated legacy-length payload (107 bytes)" time="0.002">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — hex encoding" name="rejects non-hex characters in the payload" time="0.002">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Structural validation — hex encoding" name="rejects a payload with mixed valid hex and non-hex characters" time="0.002">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Distinguishable error codes" name="prefix failure uses INVALID_PREFIX code" time="0.003">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Distinguishable error codes" name="length failure uses INVALID_LENGTH code" time="0.001">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Distinguishable error codes" name="checksum failure uses CHECKSUM_MISMATCH code" time="0">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Distinguishable error codes" name="version failure uses INVALID_VERSION code" time="0.031">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Distinguishable error codes" name="NoteBackupError is an instance of Error" time="0.001">
+    </testcase>
+    <testcase classname="Harden note deserialization (ZK-015) › Rejection before witness generation" name="importBackup fails fast before any field operations are attempted" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Zero-account sentinel identification (ZK-104)" errors="0" failures="1" skipped="0" timestamp="2026-11-30T21:34:30" time="0.985" tests="10">
+    <testcase classname="Zero-account sentinel identification (ZK-104)" name="isZeroAccountSentinel returns true for STELLAR_ZERO_ACCOUNT" time="0.002">
+    </testcase>
+    <testcase classname="Zero-account sentinel identification (ZK-104)" name="isZeroAccountSentinel returns false for a real account" time="0">
+    </testcase>
+    <testcase classname="Zero-account sentinel identification (ZK-104)" name="isZeroAccountSentinel returns false for empty string" time="0">
+    </testcase>
+    <testcase classname="Zero-account as relayer (ZK-104)" name="ZERO_FIELD_HEX is used directly for no-relayer case (not hashed address)" time="0.001">
+    </testcase>
+    <testcase classname="Zero-account as relayer (ZK-104)" name="zero relayer in serialized public inputs equals ZERO_FIELD_HEX" time="0.005">
+    </testcase>
+    <testcase classname="Zero-account as relayer (ZK-104)" name="SDK produces [0u8;32] bytes for zero relayer" time="0.009">
+    </testcase>
+    <testcase classname="Zero-account as recipient is invalid (ZK-104)" name="witness validator rejects zero-account as recipient (ZERO_FIELD_HEX in recipient field)" time="0.337">
+      <failure></failure>
+    </testcase>
+    <testcase classname="Zero-account constant consistency (ZK-104)" name="STELLAR_ZERO_ACCOUNT is a 56-char G-address" time="0.012">
+    </testcase>
+    <testcase classname="Zero-account constant consistency (ZK-104)" name="ZERO_FIELD_HEX is 64 hex zeros" time="0.004">
+    </testcase>
+    <testcase classname="Zero-account constant consistency (ZK-104)" name="isZeroAccountSentinel correctly identifies the zero account" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Denomination bound into note commitment (ZK-013)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="0.497" tests="11">
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Commitment uniqueness across denomination classes" name="commitments differ when only the denomination changes" time="0.017">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Commitment uniqueness across denomination classes" name="same nullifier and secret under denomination 0 vs non-zero produce different commitments" time="0.006">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Commitment uniqueness across denomination classes" name="commitment is deterministic: same inputs always produce same output" time="0.003">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Commitment uniqueness across denomination classes" name="denomination is available downstream for withdrawal proof checks" time="0.001">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › computeNoteCommitmentField denomination parameter" name="direct hash differs when denomination field differs" time="0.024">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › computeNoteCommitmentField denomination parameter" name="Note.getCommitment matches direct computeNoteCommitmentField call" time="0.004">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › computeNoteCommitmentField denomination parameter" name="denomination defaults to 0n in computeNoteCommitmentField" time="0.011">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Denomination as canonical field input (ZK-013)" name="denomination is protocol data stored on the note, not display metadata" time="0.001">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Denomination as canonical field input (ZK-013)" name="notes with same nullifier/secret/pool but different denominations have different commitments" time="0.009">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Denomination as canonical field input (ZK-013)" name="commitment output is a valid 32-byte hex string" time="0.003">
+    </testcase>
+    <testcase classname="Denomination bound into note commitment (ZK-013) › Denomination as canonical field input (ZK-013)" name="denomination defaults to 0n in Note constructor" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="Benchmark release baselines" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="0.367" tests="2">
+    <testcase classname="Benchmark release baselines" name="keys archive entries by version backend runtime and scenario" time="0.023">
+    </testcase>
+    <testcase classname="Benchmark release baselines" name="flags regressions when latency and memory exceed thresholds" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="Deterministic note derivation (ZK-016)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:24" time="7.432" tests="18">
+    <testcase classname="Deterministic note derivation (ZK-016) › Stability — same inputs always produce same note" name="same seed + pool + denomination always produces the same note" time="0.03">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Stability — same inputs always produce same note" name="same seed across multiple calls with no mutation between them" time="0.036">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Stability — same inputs always produce same note" name="commitment is stable for repeated derivation" time="0.022">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Isolation — changing any input changes the output" name="different seeds produce different notes" time="0.008">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Isolation — changing any input changes the output" name="different pools produce different notes for the same seed" time="0.008">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Isolation — changing any input changes the output" name="different amounts produce different notes for the same seed and pool" time="0.007">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Isolation — changing any input changes the output" name="different denominations produce different notes for the same seed, pool, and amount" time="0.007">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Field-width constraints are honoured" name="derived nullifier is exactly 31 bytes" time="0.002">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Field-width constraints are honoured" name="derived secret is exactly 31 bytes" time="0.012">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Field-width constraints are honoured" name="derived note produces a valid commitment without throwing" time="0.004">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Isolation from production randomness path" name="deterministic derivation is unaffected by the global randomness source" time="0.012">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Isolation from production randomness path" name="Note.generate and Note.deriveDeterministic never produce the same note for the same pool" time="0.026">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Seed formats" name="accepts a string seed" time="0.002">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Seed formats" name="accepts a Buffer seed" time="0.01">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Seed formats" name="accepts a Uint8Array seed" time="0.002">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Seed formats" name="string seed and equivalent Buffer seed produce the same note" time="0.014">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Default denomination parameter" name="denomination defaults to 0n when omitted" time="0.002">
+    </testcase>
+    <testcase classname="Deterministic note derivation (ZK-016) › Default denomination parameter" name="explicit 0n denomination matches the default" time="0.011">
+    </testcase>
+  </testsuite>
+  <testsuite name="Schema Versioning End-to-End Tests" errors="0" failures="4" skipped="0" timestamp="2026-11-30T21:34:24" time="7.683" tests="12">
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.1: End-to-end schema validation" name="should generate manifest with schema versions" time="0.021">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.1: End-to-end schema validation" name="should load circuit in SDK and verify schema version is stored" time="0.023">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.1: End-to-end schema validation" name="should verify SDK compatibility checking works correctly" time="0.002">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.1: End-to-end schema validation" name="should load both circuits and verify their schema versions are different" time="0.009">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.1: End-to-end schema validation" name="should verify schema version is deterministic across multiple loads" time="0.01">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.2: Migration test for backward compatibility" name="should handle manifest without schema_version fields gracefully" time="0.02">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.2: Migration test for backward compatibility" name="should regenerate manifest and add schema_version fields" time="0.587">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 0
+Received: 1
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_version_e2e.test.ts:233:29)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.2: Migration test for backward compatibility" name="should verify SDK loads updated manifest successfully" time="0.002">
+      <failure>Error: expect(received).toBeDefined()
+
+Received: undefined
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_version_e2e.test.ts:262:57)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.2: Migration test for backward compatibility" name="should verify manifest generation is idempotent" time="0.398">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 0
+Received: 1
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_version_e2e.test.ts:286:30)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Task 9.2: Migration test for backward compatibility" name="should handle circuits without public_input_schema" time="0.007">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Cross-circuit schema validation" name="should verify different circuits have different schema versions" time="0.001">
+    </testcase>
+    <testcase classname="Schema Versioning End-to-End Tests › Cross-circuit schema validation" name="should verify schema versions match their public_input_schema" time="0.007">
+      <failure>Error: expect(received).toHaveLength(expected)
+
+Expected length: 7
+Received length: 8
+Received array:  [&quot;pool_id&quot;, &quot;root&quot;, &quot;nullifier_hash&quot;, &quot;recipient&quot;, &quot;amount&quot;, &quot;relayer&quot;, &quot;fee&quot;, &quot;denomination&quot;]
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/schema_version_e2e.test.ts:358:62)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Empty-tree / bootstrap-root fixtures (ZK-025)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="0.606" tests="8">
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="zero-ladder length is depth+1 (one entry per level + leaf level 0)" time="0.005">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="ladder[0] is the all-zero 32-byte leaf" time="0.003">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="the empty-tree root matches a freshly-constructed LocalMerkleTree&apos;s root" time="0.024">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="zero-ladder is deterministic across calls" time="0.011">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="generates one fixture per (pool, denomination) class with the same canonical root" time="0.008">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="the SDK initializes a tree from the empty-root fixture" time="0.005">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="rejects empty class lists" time="0.026">
+    </testcase>
+    <testcase classname="Empty-tree / bootstrap-root fixtures (ZK-025)" name="production depth fixture lines up with PRODUCTION_MERKLE_TREE_DEPTH" time="0.005">
+    </testcase>
+  </testsuite>
+  <testsuite name="Artifact manifest validation" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="0.376" tests="4">
+    <testcase classname="Artifact manifest validation" name="accepts a manifest-matched withdraw artifact bundle" time="0.019">
+    </testcase>
+    <testcase classname="Artifact manifest validation" name="rejects a missing circuit entry before proving starts" time="0.017">
+    </testcase>
+    <testcase classname="Artifact manifest validation" name="rejects a bytecode hash mismatch" time="0.003">
+    </testcase>
+    <testcase classname="Artifact manifest validation" name="rejects an artifact path mismatch" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="ZkArtifactManifestCircuit interface" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:32" time="0.25" tests="3">
+    <testcase classname="ZkArtifactManifestCircuit interface" name="should accept schema_version as an optional field" time="0.007">
+    </testcase>
+    <testcase classname="ZkArtifactManifestCircuit interface" name="should accept circuit entry without schema_version (backward compatibility)" time="0.001">
+    </testcase>
+    <testcase classname="ZkArtifactManifestCircuit interface" name="should accept schema_version with semantic versioning format" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Note randomness boundary" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="0.479" tests="4">
+    <testcase classname="Note randomness boundary" name="supports runtime crypto selection in browser-like environments" time="0.007">
+    </testcase>
+    <testcase classname="Note randomness boundary" name="fails clearly when secure randomness is unavailable" time="0.027">
+    </testcase>
+    <testcase classname="Note randomness boundary" name="uses injected production randomness source in note generation" time="0.002">
+    </testcase>
+    <testcase classname="Note randomness boundary" name="keeps deterministic derivation isolated and stable for fixtures" time="0.006">
+    </testcase>
+  </testsuite>
+  <testsuite name="Merkle sync format (ZK-023)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="1.365" tests="9">
+    <testcase classname="Merkle sync format (ZK-023)" name="checkpoint shape matches the documented schema" time="0.112">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="includeLeaves option round-trips every leaf" time="0.134">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="checkpoint is JSON round-trip safe" time="0.136">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="guarantee 1 — sequential and batch insertion produce the same root" time="0.169">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="guarantee 2 — restoring a checkpoint preserves root, leafCount, and continued behavior" time="0.054">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="guarantee 3 — resuming from a mid-history checkpoint matches a from-scratch rebuild" time="0.126">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="syncCommitmentBatch returns a checkpoint compatible with fromCheckpoint" time="0.036">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="checkpoint without leaves still supports continued ingestion (small footprint mode)" time="0.092">
+    </testcase>
+    <testcase classname="Merkle sync format (ZK-023)" name="rejects checkpoints whose frontier length does not match depth" time="0.071">
+    </testcase>
+  </testsuite>
+  <testsuite name="Canonical pool id derivation (ZK-121)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:32" time="0.402" tests="2">
+    <testcase classname="Canonical pool id derivation (ZK-121)" name="derives expected XLM-native fixture id" time="0.002">
+    </testcase>
+    <testcase classname="Canonical pool id derivation (ZK-121)" name="derives expected token-contract fixture id" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Runtime Capability Detection" errors="0" failures="3" skipped="0" timestamp="2026-11-30T21:34:24" time="7.977" tests="29">
+    <testcase classname="Runtime Capability Detection › detectRuntimeType" name="should detect Node.js runtime" time="0.007">
+    </testcase>
+    <testcase classname="Runtime Capability Detection › detectRuntimeType" name="should return a valid RuntimeType" time="0.001">
+    </testcase>
+    <testcase classname="Runtime Capability Detection › hasSecureRandomness" name="should return true in Node.js environment" time="0.001">
+    </testcase>
+    <testcase classname="Runtime Capability Detection › canLoadArtifactsFromFilesystem" name="should return true in Node.js environment" time="0.001">
+    </testcase>
+    <testcase classname="Runtime Capability Detection › canSupportWasmProving" name="should return true when WebAssembly is available" time="0.001">
+    </testcase>
+    <testcase classname="Capability Detection Engine › detectCapabilities" name="should return complete ZkCapabilities object" time="0.01">
+    </testcase>
+    <testcase classname="Capability Detection Engine › detectCapabilities" name="should have boolean values for capability flags" time="0.002">
+    </testcase>
+    <testcase classname="Capability Detection Engine › detectCapabilities" name="should have a valid runtime type" time="0.001">
+    </testcase>
+    <testcase classname="Capability Detection Engine › detectCapabilities" name="should return an array of limitations" time="0">
+    </testcase>
+    <testcase classname="Capability Detection Engine › detectCapabilities" name="should always support witness formatting" time="0">
+    </testcase>
+    <testcase classname="Capability Detection Engine › detectCapabilities" name="should support proving in Node.js with crypto" time="0">
+    </testcase>
+    <testcase classname="Capability Checks › assertCapability" name="should not throw for supported capabilities in Node.js" time="0.005">
+    </testcase>
+    <testcase classname="Capability Checks › assertCapability" name="should throw UnsupportedRuntimeError for unsupported prove capability when appropriate" time="0.016">
+    </testcase>
+    <testcase classname="Capability Checks › isCapabilitySupported" name="should return true for format-witness in all environments" time="0.001">
+    </testcase>
+    <testcase classname="Capability Checks › isCapabilitySupported" name="should return true for secure-randomness in Node.js" time="0">
+    </testcase>
+    <testcase classname="Capability Checks › isCapabilitySupported" name="should return true for load-artifacts in Node.js" time="0.008">
+    </testcase>
+    <testcase classname="Capability Checks › isCapabilitySupported" name="should return boolean values only" time="0.001">
+    </testcase>
+    <testcase classname="Capability Checks › assertProvingBackendSupported" name="should not throw in Node.js environment" time="0">
+    </testcase>
+    <testcase classname="Capability Checks › assertWitnessFormattingSupported" name="should not throw in any environment" time="0.001">
+    </testcase>
+    <testcase classname="UnsupportedRuntimeError" name="should create error with all required fields" time="0">
+    </testcase>
+    <testcase classname="UnsupportedRuntimeError" name="should be an instance of Error" time="0">
+    </testcase>
+    <testcase classname="UnsupportedRuntimeError" name="should work without suggestion parameter" time="0.001">
+    </testcase>
+    <testcase classname="NoirBackend Capability Integration › capability propagation" name="should expose capabilities through backend API" time="0.001">
+    </testcase>
+    <testcase classname="Withdrawal Capability Integration › canGenerateWithdrawalProof" name="should return true in Node.js environment" time="0.245">
+      <failure></failure>
+    </testcase>
+    <testcase classname="Withdrawal Capability Integration › getWithdrawalCapabilities" name="should return capabilities object" time="0.025">
+      <failure></failure>
+    </testcase>
+    <testcase classname="Capability Edge Cases" name="should handle repeated capability checks consistently" time="0">
+    </testcase>
+    <testcase classname="Capability Edge Cases" name="should provide actionable limitations when capabilities are missing" time="0">
+    </testcase>
+    <testcase classname="SDK Export Verification" name="should export capability types from main index" time="1.15">
+      <failure></failure>
+    </testcase>
+    <testcase classname="SDK Export Verification" name="should export capability helpers from backends" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="ZK SDK Dependency Resolution" errors="0" failures="4" skipped="0" timestamp="2026-11-30T21:34:31" time="1.504" tests="17">
+    <testcase classname="ZK SDK Dependency Resolution › Main SDK Entrypoint" name="should load the main SDK index without errors" time="1.135">
+      <failure>Error: expect(received).not.toThrow()
+
+Error name:    &quot;TSError&quot;
+Error message: &quot;src/offline_verify.ts:191:7 - error TS2345: Argument of type &apos;import(\&quot;/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/src/types\&quot;).ZkArtifactManifest&apos; is not assignable to parameter of type &apos;import(\&quot;/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/src/backends/noir\&quot;).ZkArtifactManifest&apos;.
+  Types of property &apos;version&apos; are incompatible.
+    Type &apos;string | number&apos; is not assignable to type &apos;number&apos;.
+      Type &apos;string&apos; is not assignable to type &apos;number&apos;.·
+191       manifest,
+          ~~~~~~~~&quot;
+
+
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/zk_smoke.test.ts:18:49)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Main SDK Entrypoint" name="should export core ZK modules from the main entrypoint" time="0.005">
+      <failure></failure>
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Poseidon Module" name="should load poseidon module without errors" time="0.002">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Poseidon Module" name="should export poseidon hashing functions" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Poseidon Module" name="should execute a basic poseidon hash operation" time="0.002">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Noir Backend Module" name="should load noir backend module without errors" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Noir Backend Module" name="should export Noir backend classes and interfaces" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Noir Backend Module" name="should export type definitions for Noir artifacts" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Encoding Module" name="should load encoding module without errors" time="0.001">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Encoding Module" name="should export withdrawal public input schema" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Encoding Module" name="should export field encoding utilities" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Public Inputs Module" name="should load public_inputs module without errors" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Public Inputs Module" name="should export schema constants" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Proof Module" name="should load proof module without errors" time="0.019">
+      <failure>Error: expect(received).not.toThrow()
+
+Error name:    &quot;TSError&quot;
+Error message: &quot;src/structural_guards.ts:73:7 - error TS2345: Argument of type &apos;\&quot;VK_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+73       &apos;VK_FORMAT&apos;,
+         ~~~~~~~~~~~
+src/structural_guards.ts:82:7 - error TS2345: Argument of type &apos;\&quot;VK_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+82       &apos;VK_FORMAT&apos;,
+         ~~~~~~~~~~~
+src/structural_guards.ts:91:7 - error TS2345: Argument of type &apos;\&quot;VK_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+91       &apos;VK_FORMAT&apos;,
+         ~~~~~~~~~~~
+src/structural_guards.ts:100:7 - error TS2345: Argument of type &apos;\&quot;VK_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+100       &apos;VK_FORMAT&apos;,
+          ~~~~~~~~~~~
+src/structural_guards.ts:109:7 - error TS2345: Argument of type &apos;\&quot;VK_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+109       &apos;VK_FORMAT&apos;,
+          ~~~~~~~~~~~
+src/structural_guards.ts:120:9 - error TS2345: Argument of type &apos;\&quot;VK_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+120         &apos;VK_FORMAT&apos;,
+            ~~~~~~~~~~~
+src/structural_guards.ts:139:7 - error TS2345: Argument of type &apos;\&quot;PUBLIC_INPUT_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+139       &apos;PUBLIC_INPUT_FORMAT&apos;,
+          ~~~~~~~~~~~~~~~~~~~~~
+src/structural_guards.ts:149:9 - error TS2345: Argument of type &apos;\&quot;PUBLIC_INPUT_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+149         &apos;PUBLIC_INPUT_FORMAT&apos;,
+            ~~~~~~~~~~~~~~~~~~~~~
+src/structural_guards.ts:166:7 - error TS2345: Argument of type &apos;\&quot;PUBLIC_INPUT_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+166       &apos;PUBLIC_INPUT_FORMAT&apos;,
+          ~~~~~~~~~~~~~~~~~~~~~
+src/structural_guards.ts:178:9 - error TS2345: Argument of type &apos;\&quot;PUBLIC_INPUT_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+178         &apos;PUBLIC_INPUT_FORMAT&apos;,
+            ~~~~~~~~~~~~~~~~~~~~~
+src/structural_guards.ts:187:9 - error TS2345: Argument of type &apos;\&quot;PUBLIC_INPUT_FORMAT\&quot;&apos; is not assignable to parameter of type &apos;\&quot;MERKLE_PATH\&quot; | \&quot;MERKLE_ROOT\&quot; | \&quot;LEAF_INDEX\&quot; | \&quot;FIELD_ENCODING\&quot; | \&quot;ADDRESS\&quot; | \&quot;WITNESS_SEMANTICS\&quot; | \&quot;PUBLIC_INPUT_SCHEMA\&quot; | \&quot;PROOF_FORMAT\&quot; | \&quot;DENOMINATION\&quot;&apos;.·
+187         &apos;PUBLIC_INPUT_FORMAT&apos;,
+            ~~~~~~~~~~~~~~~~~~~~~&quot;
+
+
+    at Object.&lt;anonymous&gt; (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/test/zk_smoke.test.ts:120:49)
+    at Promise.then.completed (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:121:9)
+    at run (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/home/rhysw/bounty-hunter/drafts/ANAVHEOBA_PrivacyLayer_347/sdk/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Proof Module" name="should export ProofGenerator class" time="0.004">
+      <failure></failure>
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Backends Index" name="should load backends index without errors" time="0">
+    </testcase>
+    <testcase classname="ZK SDK Dependency Resolution › Backends Index" name="should re-export Noir backend" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="Merkle sibling tamper matrix (ZK-027)" errors="0" failures="0" skipped="0" timestamp="2026-11-30T21:34:31" time="1.645" tests="82">
+    <testcase classname="Merkle sibling tamper matrix (ZK-027)" name="baseline — the unmodified proof recomputes to the published root" time="0.136">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 0 breaks the recomputed root" time="0.003">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 1 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 2 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 3 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 4 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 5 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 6 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 7 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 8 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 9 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 10 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 11 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 12 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 13 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 14 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 15 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 16 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 17 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 18 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="tampering with the sibling at level 19 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 0 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 1 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 2 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 3 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 4 breaks the recomputed root" time="0.003">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 5 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 6 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 7 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 8 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 9 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 10 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 11 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 12 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 13 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 14 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 15 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 16 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 17 breaks the recomputed root" time="0.003">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 18 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › left leaf position" name="swapping the index bit at level 19 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 0 breaks the recomputed root" time="0.003">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 1 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 2 breaks the recomputed root" time="0.003">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 3 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 4 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 5 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 6 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 7 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 8 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 9 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 10 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 11 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 12 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 13 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 14 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 15 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 16 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 17 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 18 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="tampering with the sibling at level 19 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 0 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 1 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 2 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 3 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 4 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 5 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 6 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 7 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 8 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 9 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 10 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 11 breaks the recomputed root" time="0.003">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 12 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 13 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 14 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 15 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 16 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 17 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 18 breaks the recomputed root" time="0.001">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027) › right leaf position" name="swapping the index bit at level 19 breaks the recomputed root" time="0.002">
+    </testcase>
+    <testcase classname="Merkle sibling tamper matrix (ZK-027)" name="distinguishes value mutation from index mutation at the same level" time="0.124">
+    </testcase>
+  </testsuite>
+</testsuites>
